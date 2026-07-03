@@ -135,3 +135,5 @@ Perfect for blog-style layouts where you want a centered readable column.
 * **My Implementation:** [GitHub Issues](examples/sample1.tsx)
 
 ---
+
+<!-- docs pass: 2026-07-03T04:33:32Z -->
